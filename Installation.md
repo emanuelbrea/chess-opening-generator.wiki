@@ -20,7 +20,7 @@ Preferably it should be > 3.7
 
 ***
 
-6. Check that .env file points to the database.
+6. Check that .env file points to the database. Usually the URL of the database is something like: postgresql://username:password@localhost:5432/postgres
 
 ***
 7. Run `flask --app opening_generator --debug run` . It will start on port 5000.
